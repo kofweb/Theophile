@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Théophile — Dev Web & Mobile</title>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="index.css">
+
+</head>
+<body>
+
+<div class="card">
+  <div class="card-header">
+    <div class="avatar-wrap">
+<div class="profil"></div>
+    </div>
+    <div class="card-name">Théophile</div>
+    <div class="card-role">Dévéloppeur web</div>
+    <p class="card-bio">Je crée des apps web et mobiles complètes — de l'interface au backend. Flutter, Firebase et du code propre.</p>
+  </div>
+
+  <div class="divider"></div>
+
+  <div class="card-skills">
+    <span class="pill">Flutter</span>
+    <span class="pill">Firebase</span>
+    <span class="pill">JavaScript</span>
+    <span class="pill">HTML/CSS</span>
+    <span class="pill">PHP</span>
+    <span class="pill">MySQL</span>
+    <span class="pill">WordPress</span>
+  </div>
+
+  <div class="divider"></div>
+
+  <div class="card-contacts">
+    <a class="contact-row" href="mailto:theophilekoffieklu@email.com" onclick="copyEmail(event)">
+      <div class="contact-icon ci-mail">✉️</div>
+      <div class="contact-info">
+        <div class="contact-label">Email</div>
+        <div class="contact-value">theophilekoffieklu@email.com</div>
+      </div>
+      <div class="contact-arrow">↗</div>
+    </a>
+    <a class="contact-row" href="https://github.com" target="_blank">
+      <div class="contact-icon ci-gh">🐙</div>
+      <div class="contact-info">
+        <div class="contact-label">GitHub</div>
+        <div class="contact-value">github.com/theophile</div>
+      </div>
+      <div class="contact-arrow">↗</div>
+    </a>
+    <a class="contact-row" href="https://linkedin.com" target="_blank">
+      <div class="contact-icon ci-li">💼</div>
+      <div class="contact-info">
+        <div class="contact-label">LinkedIn</div>
+        <div class="contact-value">Théophile — Dev</div>
+      </div>
+      <div class="contact-arrow">↗</div>
+    </a>
+    <a class="contact-row" href="https://wa.me/+22893361939" target="_blank">
+      <div class="contact-icon ci-wa">💬</div>
+      <div class="contact-info">
+        <div class="contact-label">WhatsApp</div>
+        <div class="contact-value">+22893361939</div>
+      </div>
+      <div class="contact-arrow">↗</div>
+    </a>
+  </div>
+
+  <div class="card-footer">
+    <div class="footer-dot"></div>
+    <span class="footer-text">Disponible pour missions</span>
+    <div class="footer-dot"></div>
+  </div>
+</div>
+
+<div class="toast" id="toast">✓ Email copié</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
